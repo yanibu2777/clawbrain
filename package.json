@@ -1,0 +1,47 @@
+{
+  "name": "clawbrain",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Long-term memory layer for OpenClaw that learns and recalls your context automatically",
+  "main": "src/index.ts",
+  "keywords": [
+    "openclaw",
+    "clawbrain",
+    "memory",
+    "ai-assistant",
+    "plugin",
+    "long-term-memory",
+    "context",
+    "recall",
+    "semantic-search"
+  ],
+  "author": "yanibu2777",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yanibu2777/clawbrain.git"
+  },
+  "homepage": "https://github.com/yanibu2777/clawbrain#readme",
+  "bugs": {
+    "url": "https://github.com/yanibu2777/clawbrain/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "openclaw": {
+    "extensions": ["./src/index.ts"]
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.0"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/clawbrain.test.mjs"
+  }
+}

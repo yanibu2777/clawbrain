@@ -1,0 +1,32 @@
+{
+  "id": "clawbrain",
+  "name": "ClawBrain Memory",
+  "description": "Long-term memory layer that learns and recalls your context automatically",
+  "version": "1.0.0",
+  "kind": "extension",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "dataDir": {
+        "type": "string",
+        "description": "Directory to store memory data (default: ~/.clawbrain)"
+      },
+      "maxResults": {
+        "type": "number",
+        "description": "Default max search results",
+        "default": 10
+      },
+      "autoCapture": {
+        "type": "boolean",
+        "description": "Auto-capture observations from conversations",
+        "default": true
+      }
+    }
+  },
+  "uiHints": {
+    "dataDir": { "label": "Data Directory", "placeholder": "~/.clawbrain" },
+    "maxResults": { "label": "Max Results" },
+    "autoCapture": { "label": "Auto-Capture" }
+  }
+}
